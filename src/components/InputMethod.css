@@ -1,0 +1,106 @@
+.input-method {
+  text-align: center;
+  max-width: 900px;
+  width: 100%;
+}
+
+.explanation-section {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 2.5rem;
+  margin-bottom: 3rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: left;
+}
+
+.explanation-title {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.explanation-text {
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+}
+
+.explanation-text:last-child {
+  margin-bottom: 0;
+}
+
+.method-title {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 3rem;
+  font-weight: 600;
+}
+
+.method-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.method-card {
+  background: white;
+  border-radius: 20px;
+  padding: 3rem 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.method-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  color: #667eea;
+}
+
+.method-card h3 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.method-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .explanation-section {
+    padding: 2rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .explanation-title {
+    font-size: 1.5rem;
+  }
+
+  .explanation-text {
+    font-size: 1rem;
+  }
+
+  .method-cards {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .method-title {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .method-card {
+    padding: 2rem 1.5rem;
+  }
+}
